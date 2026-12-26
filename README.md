@@ -1,7 +1,9 @@
+<img src="https://tessaayv79.github.io/assets/art/argus-cti.svg" width="100%" alt="Model statements are verified or rejected one by one.">
+
 # ARGUS-CTI
 
 **A governed language-model pipeline for cyber threat intelligence.**
-Course prototype for MCSC 6003 *Advanced Threat Intelligence and Analysis*, Project A: *Evaluating Generative AI and Large Language Models for Automating and Enhancing Cyber Threat Intelligence*. Nejla Ayvazoglu.
+A research prototype by Tessa Nejla Ayvazoglu.
 
 > Question: to what extent can LLMs enhance the CTI lifecycle without unacceptable intelligence-quality and security risks?
 > Answer of this prototype: **augment the analyst and restrict the model to tasks that can be checked.** The model proposes, fixed rules compare each proposal with the source, and people approve what can cause harm.
@@ -63,9 +65,9 @@ The retriever placed the correct technique among its 8 candidates in 82% of case
 
 **Limits.** One small model, small tests, reports and attacks written by the author. Use the direction of the results, not the exact level.
 
-## Map to the brief
+## Where each capability lives
 
-| Task | Where |
+| Capability | Where |
 |---|---|
 | 1 CTI challenges | Cases, enrichment, three audience products |
 | 2 Lifecycle | `planning.py` to `dissemination.py`, feedback in `store.py` |
