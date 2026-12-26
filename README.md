@@ -2,6 +2,8 @@
 
 # ARGUS-CTI
 
+[Project brief (PDF)](https://tessaayv79.github.io/briefs/argus-cti.pdf) · [Portfolio](https://tessaayv79.github.io)
+
 **A governed language-model pipeline for cyber threat intelligence.**
 A research prototype by Tessa Nejla Ayvazoglu.
 
