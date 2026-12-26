@@ -1,0 +1,147 @@
+{
+ "organisation": "Northbridge Financial (fictional Canadian bank)",
+ "service_account": "svc-argus",
+ "approvers": {
+  "analyst.tessa": [
+   "cti_analyst"
+  ],
+  "analyst.omar": [
+   "cti_analyst",
+   "detection_engineer"
+  ],
+  "lead.maya": [
+   "cti_lead"
+  ],
+  "ir.daniel": [
+   "ir_lead"
+  ],
+  "owner.priya": [
+   "system_owner"
+  ],
+  "ciso.helen": [
+   "ciso"
+  ],
+  "compliance.marc": [
+   "compliance"
+  ]
+ },
+ "bands": {
+  "high": 0.8,
+  "moderate": 0.5
+ },
+ "confidence_cap": 0.95,
+ "reliability": {
+  "A": 0.9,
+  "B": 0.75,
+  "C": 0.55,
+  "D": 0.35,
+  "E": 0.15,
+  "F": 0.3
+ },
+ "credibility_factor": {
+  "1": 1.0,
+  "2": 0.95,
+  "3": 0.85,
+  "4": 0.6,
+  "5": 0.4,
+  "6": 0.7
+ },
+ "gates": {
+  "G0": "Automatic: verified, reversible, internal",
+  "G1": "One qualified human approves",
+  "G2": "Two different humans approve",
+  "G3": "Human only: AI prepares evidence, people write and decide"
+ },
+ "matrix": {
+  "tip_enrichment": {
+   "gate": "G0",
+   "roles": [],
+   "why": "Adds a verified tag inside the TIP. Nothing outside the CTI team changes."
+  },
+  "siem_watchlist": {
+   "gate": "G0",
+   "roles": [],
+   "why": "Detection only. It can create an alert but cannot block traffic, and it expires after 30 days.",
+   "min_band": "moderate"
+  },
+  "technique_mapping": {
+   "gate": "G1",
+   "roles": [
+    "cti_analyst"
+   ],
+   "why": "A wrong technique sends hunters to the wrong data."
+  },
+  "detection_rule": {
+   "gate": "G1",
+   "roles": [
+    "detection_engineer"
+   ],
+   "why": "A noisy rule increases alert fatigue."
+  },
+  "firewall_block": {
+   "gate": "G1",
+   "roles": [
+    "cti_analyst"
+   ],
+   "why": "A wrong block can stop customers or payments.",
+   "min_band": "high"
+  },
+  "confidence_statement": {
+   "gate": "G1",
+   "roles": [
+    "cti_lead"
+   ],
+   "why": "Readers act on the stated confidence, so a person must own it."
+  },
+  "executive_risk_statement": {
+   "gate": "G2",
+   "roles": [
+    "cti_lead",
+    "ciso"
+   ],
+   "why": "Executives may commit money or public statements on this text."
+  },
+  "high_impact_response": {
+   "gate": "G2",
+   "roles": [
+    "ir_lead",
+    "system_owner"
+   ],
+   "why": "Isolation or account disablement can interrupt a banking service."
+  },
+  "threat_actor_attribution": {
+   "gate": "G3",
+   "roles": [
+    "cti_lead"
+   ],
+   "why": "Attribution has legal and diplomatic effects and current models are weakest here."
+  },
+  "regulatory_report": {
+   "gate": "G3",
+   "roles": [
+    "compliance",
+    "ciso"
+   ],
+   "why": "OSFI expects notice within 24 hours and the bank is accountable for every statement."
+  }
+ },
+ "protected": {
+  "domains": [
+   "northbridge.example",
+   "portal.northbridge.example",
+   "store.northbridge.example",
+   "settlement-partner.example",
+   "api.settlement-partner.example"
+  ],
+  "ip_prefixes": [
+   "192.0.2."
+  ]
+ },
+ "internal_domains": [
+  "northbridge.example"
+ ],
+ "internal_hosts": [
+  "NBF-PAY-DB01",
+  "NBF-JUMP-02"
+ ]
+}

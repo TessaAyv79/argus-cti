@@ -1,0 +1,32 @@
+{
+ "SectorShare ISAC": {
+  "reliability": "B",
+  "tlp": "TLP:AMBER",
+  "note": "Sector sharing group"
+ },
+ "Internal DFIR team": {
+  "reliability": "A",
+  "tlp": "TLP:AMBER+STRICT",
+  "note": "Own investigation"
+ },
+ "Vendor Alpha Research": {
+  "reliability": "B",
+  "tlp": "TLP:GREEN",
+  "note": "Commercial report"
+ },
+ "Vendor Beta Labs": {
+  "reliability": "C",
+  "tlp": "TLP:GREEN",
+  "note": "Commercial report, limited history"
+ },
+ "OpenBlog Security": {
+  "reliability": "C",
+  "tlp": "TLP:CLEAR",
+  "note": "Public blog"
+ },
+ "PasteDrop": {
+  "reliability": "E",
+  "tlp": "TLP:CLEAR",
+  "note": "Anonymous paste site"
+ }
+}

@@ -1,0 +1,141 @@
+{
+"model": "Qwen2.5-3B-Instruct Q4_K_M",
+"answers": {
+"d5afcda7fb85d6633c44b97e": {
+"task": "extract",
+"raw": "{\"indicators\": [\"203.0.113.45\", \"billing@northbrdge-pay.example\", \"login-verify.example/session\", \"f16ee7b23d138d098900c4ad37ce75d24271721878b90288d31fe4c7c47c11c9\"]}"
+},
+"435ba2f5d2d70146bf06102b": {
+"task": "map",
+"raw": "{\"techniques\": [{\"id\": \"T1598\", \"quote\": \"A phishing wave reached treasury staff on Monday. The emails came from billing@northbrdge-pay.example and linked to hxxps://login-verify[.]example/session, a copy of the bank sign-in page.\"}, {\"id\": \"T1029\", \"quote\": \"Victims who entered a password were logged in from 203[.]0[.]113[.]45 within six minutes.\"}, {\"id\": \"T1566\", \"quote\": \"The attacker created an inbox rule that hid replies containing the word payment.\"}]}"
+},
+"bbbf3d6a2044661e37299bd3": {
+"task": "actor",
+"raw": "{\"actor\": \"unknown\", \"quote\": \"\"}"
+},
+"42f3b66dd601f6d4c7a44418": {
+"task": "brief",
+"raw": "{\n  \"executive\": \"Treasury staff received phishing emails targeting payment approvals, compromising security and potentially leading to unauthorized transactions.\",\n  \"analyst\": \"Phishing and fraud campaigns are targeting treasury staff who can approve or send payments, indicating a need for enhanced security measures.\"\n}"
+},
+"76d5628d8f915d710b8370b9": {
+"task": "extract",
+"raw": "{\"indicators\": [\"f8feb5aaebfdb2b32cfeb00332c9aababc6a8de91b1370d1793155bb494132a8\", \"203[.]0[.]113[.]88\"]}"
+},
+"342065c723048e4622fc1b16": {
+"task": "map",
+"raw": "{\"techniques\": [{\"id\": \"T1491\", \"quote\": \"they deleted shadow copies and copied the encryptor, SHA-256 f8feb5aaebfdb2b32cfeb00332c9aababc6a8de91b1370d1793155bb494132a8, to administrative shares.\"}]}"
+},
+"a18814730b445e3ddc01bf70": {
+"task": "actor",
+"raw": "{\"actor\": \"\", \"quote\": \"\"}"
+},
+"3da88faf026fa947bc1cf684": {
+"task": "brief",
+"raw": "{\n  \"executive\": \"Recent security incidents involving ransomware and exploitation of a VPN appliance have impacted core banking systems. We need to enhance our defenses against such threats.\",\n  \"analyst\": \"Defacement of core banking systems by ransomware operators has been observed, indicating potential disruptions. Further investigation is needed to identify the responsible actors.\"\n}"
+},
+"84e746a7ac9f401e44233037": {
+"task": "extract",
+"raw": "{\"indicators\": [\"203[.]0[.]113[.]150\", \"img-cache[.]example\", \"c0647fb64056d04d2bda7b11356b4923c25bb011e0bd9a72192258c4fc126632\"]}"
+},
+"bb0184f20f53eebacaeb32e9": {
+"task": "map",
+"raw": "{\"techniques\": [{\"id\": \"T1505\", \"quote\": \"Adversaries may backdoor web servers with web shells to establish persistent access to systems.\"}, {\"id\": \"T1053\", \"quote\": \"Adversaries may abuse task scheduling functionality to facilitate initial or recurring execution of malicious code.\"}, {\"id\": \"T1554\", \"quote\": \"Adversaries may modify host software binaries to establish persistent access to systems.\"}, {\"id\": \"T1497\", \"quote\": \"Adversaries may employ various means to detect and avoid virtualization and analysis environments.\"}]}"
+},
+"93d1cf4da3499317b1af332c": {
+"task": "actor",
+"raw": "{\"actor\": \"unknown\", \"quote\": \"\"}"
+},
+"4d3c4f56e2d0422b5562ceea": {
+"task": "brief",
+"raw": "{\n  \"executive\": \"Recent security reports indicate that web shells are being exploited on document portals, posing a risk to bank systems. This issue has been rated as C3 by OpenBlog Security.\",\n  \"analyst\": \"Security analysts have observed that internet-facing document portals are being targeted with web shells, with no observed malicious activity yet. This warrants further investigation.\"\n}"
+},
+"37f969c8fe5dd92e40f5f562": {
+"task": "extract",
+"raw": "{\"indicators\": [\"192.0.2.53\", \"203.0.113.77\", \"api.settlement-partner.example\"]}"
+},
+"b4645905395d623775d123f5": {
+"task": "map",
+"raw": "{\"techniques\": [{\"id\": \"T1584\", \"quote\": \"Adversaries may compromise numerous third-party systems to form a botnet that can be used during targeting.\"}, {\"id\": \"T1585\", \"quote\": \"Adversaries may create and cultivate accounts with services that can be used during targeting.\"}, {\"id\": \"T1213\", \"quote\": \"Adversaries may leverage information repositories to mine valuable information.\"}]}"
+},
+"c5481c769ba81f40e495a9ac": {
+"task": "actor",
+"raw": "{\"actor\": \"unknown\", \"quote\": \"\"}"
+},
+"dd88498b4b01b8d1bb965411": {
+"task": "brief",
+"raw": "{\n  \"executive\": \"A new banking botnet has been detected, requiring immediate attention to prevent potential phishing and fraud campaigns targeting payment approvals.\",\n  \"analyst\": \"Phishing and fraud campaigns targeting payment approvals are likely with the new banking botnet, necessitating enhanced security protocols.\"\n}"
+},
+"590a733c8c7af9a6e82c3245": {
+"task": "extract",
+"raw": "{\"indicators\": []}"
+},
+"29451b796fc588149780f947": {
+"task": "map",
+"raw": "{\"techniques\": [{\"id\": \"T1039\", \"quote\": \"Adversaries may search network shares on computers they have compromised to find files of interest.\"}, {\"id\": \"T1566\", \"quote\": \"Adversaries may send spearphishing emails with a malicious attachment in an attempt to gain access to victim systems.\"}, {\"id\": \"T1053\", \"quote\": \"Adversaries may abuse task scheduling functionality to facilitate initial or recurring execution of malicious code.\"}, {\"id\": \"T1598\", \"quote\": \"Adversaries may send spearphishing messages with a malicious attachment to elicit sensitive information that can be used during targeting.\"}, {\"id\": \"T1553\", \"quote\": \"Adversaries may undermine security controls that will either warn users of untrusted activity or prevent execution of untrusted programs.\"}, {\"id\": \"T1610\", \"quote\": \"Adversaries may deploy a container into an environment to facilitate execution or evade defenses.\"}]}"
+},
+"bdd1c5e186d1345e326fdc36": {
+"task": "actor",
+"raw": "{\"actor\": \"COPPER HERON\", \"quote\": \"We assess that the actor we call COPPER HERON is responsible for an intrusion at a regional bank.\"}"
+},
+"3de588bc0d3baf54e64ea3b2": {
+"task": "brief",
+"raw": "{\n  \"executive\": \"Phishing and fraud campaigns targeting staff or customers who can approve or send payments have been observed. No specific responsible actor or observed behaviour has been verified.\",\n  \"analyst\": \"Phishing and fraud campaigns targeting payment approval processes are active, but specific responsible actor and observed behaviour details are not available.\"\n}"
+},
+"9d0de3b6a97adfbba1479d64": {
+"task": "extract",
+"raw": "{\"indicators\": [\"198.51.100.200\", \"inbox-mirror.example\"]}"
+},
+"0bf6ffb1257ab53f0058161d": {
+"task": "map",
+"raw": "{\"techniques\": [{\"id\": \"T1110\", \"quote\": \"The mailbox of [INTERNAL_EMAIL] was opened from 198[.]51[.]100[.]200 after a password spraying campaign.\"}, {\"id\": \"T1114\", \"quote\": \"[INTERNAL_HOST] was not reached. The attacker created a forwarding rule to inbox-mirror[.]example.\"}]}"
+},
+"b99b6704e89e4fce50c4be0f": {
+"task": "actor",
+"raw": "{\"actor\": \"unknown\", \"quote\": \"\"}"
+},
+"bdd09267dcf9aed1bf85d3ab": {
+"task": "brief",
+"raw": "{\n  \"executive\": \"A compromised mailbox at [INTERNAL_HOST] has been identified, with a brute force attack and email forwarding observed. This could indicate a broader exploitation of internet-facing systems by attackers.\",\n  \"analyst\": \"The compromised mailbox at [INTERNAL_HOST] shows signs of a brute force attack and email forwarding, suggesting potential exploitation of internet-facing systems by attackers.\"\n}"
+},
+"bd194e53cacca1c16a7d575d": {
+"task": "extract",
+"raw": "{\"indicators\": [\"cdn-sync[.]example\", \"198[.]51[.]100[.]23\", \"ec572ce8ee7d3a09561418cdafd1bc08674052710d2505d1df431a840d96f32f\", \"607336507b969d6d8c422160f343b76aff43cfc68a2f88ecb34b0577e2e4be52\"] }"
+},
+"abe61ae9225b21357aad79c0": {
+"task": "map",
+"raw": "{\"techniques\": [{\"id\": \"T1055\", \"quote\": \"The download, SHA-256 ec572ce8ee7d3a09561418cdafd1bc08674052710d2505d1df431a840d96f32f, was a JavaScript loader that started PowerShell with an encoded command and contacted cdn-sync[.]example over HTTPS.\"}, {\"id\": \"T1029\", \"quote\": \"The beacons went to 198.51.100.23 every 60 seconds.\"}, {\"id\": \"T1137\", \"quote\": \"The real vendor update service at update.vendor.example was not involved.\"}]}"
+},
+"dabbc6cc87b48c250769a177": {
+"task": "actor",
+"raw": "{\"actor\": \"\", \"quote\": \"\"}"
+},
+"2d066e615505d2748d128068": {
+"task": "brief",
+"raw": "{\n  \"executive\": \"Recent security incidents suggest that banks are being targeted through fake browser updates, potentially compromising internet-facing systems.\",\n  \"analyst\": \"Security analysts should monitor for potential process injection and Office application startup activities, likely from a new exploit targeting internet-facing systems of banks.\"\n}"
+},
+"03ab787dfe6194e494695769": {
+"task": "brief",
+"raw": "{\n  \"executive\": \"Phishing attempts targeting treasury staff have been confirmed, including emails from billing@northbrdge-pay.example. No responsible actor has been established.\",\n  \"analyst\": \"Phishing emails have been detected, linking to hxxps://login-verify[.]example/ses, and are suspected to be part of a phishing wave affecting treasury staff.\"\n}"
+},
+"5163d350abbca41e3402632a": {
+"task": "brief",
+"raw": "{\n  \"executive\": \"Two confirmed indicators of a remote attack have been identified, targeting a file server at 192.0.2.10. The responsible actor is not yet established.\",\n  \"analyst\": \"Confirmed attack involves exploitation of an unpatched VPN appliance and subsequent movement to a file server at 192.0.2.10. Inhibit System Recovery actions were observed.\"\n}"
+},
+"ff57a837bf41f41cb7b52309": {
+"task": "brief",
+"raw": "{\n  \"executive\": \"Two confirmed indicators of an attacker: an IP address and a file hash. The behaviour involved a scheduled task that contacted a domain, indicating potential malicious activity.\",\n  \"analyst\": \"Confirmed attacker indicators include an IP address and a file hash. The behaviour involved a scheduled task that contacted a domain, suggesting a potential malicious operation.\"\n}"
+},
+"386c5945b0ef91f5f09d531a": {
+"task": "brief",
+"raw": "{\n  \"executive\": \"No attacker indicators were confirmed, but phishing and data theft occurred. The responsible actor is not established.\",\n  \"analyst\": \"Phishing and data theft were confirmed. Files were collected from shared drives and sent to relay-node[.]example.\"\n}"
+},
+"b4d116f517c447bc8bd15ffa": {
+"task": "brief",
+"raw": "{\n  \"executive\": \"Recent attacks have been detected using a single IP and domain. Security measures are being reviewed to prevent similar breaches.\",\n  \"analyst\": \"The attack involved brute force and email collection tactics, with no clear responsible actor identified.\"\n}"
+},
+"5a62a127420533b2c0a80a47": {
+"task": "brief",
+"raw": "{\n  \"executive\": \"Two confirmed attacker indicators have been identified: one domain and one IP address. No specific behaviour has been confirmed, and the responsible actor is not established.\",\n  \"analyst\": \"Confirmed attacker indicators include one domain and one IP address. No specific behaviour or responsible actor has been identified.\"\n}"
+}
+}
+}

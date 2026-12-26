@@ -1,0 +1,26 @@
+[
+ {
+  "id": "PIR-1",
+  "owner": "Head of Payments",
+  "text": "Which phishing and fraud campaigns target staff or customers who can approve or send payments?",
+  "keywords": "phishing payment treasury wire login credentials fraud sms mobile"
+ },
+ {
+  "id": "PIR-2",
+  "owner": "CISO",
+  "text": "Which ransomware operators or intrusions could interrupt core banking and how do they enter?",
+  "keywords": "ransomware encryptor vpn exploit shadow copies rdp service account extortion intrusion espionage actor"
+ },
+ {
+  "id": "PIR-3",
+  "owner": "Head of Infrastructure",
+  "text": "Which internet-facing systems of banks are being exploited now?",
+  "keywords": "web shell portal appliance exploited vulnerability loader compromised site cloud account spraying multifactor"
+ },
+ {
+  "id": "PIR-4",
+  "owner": "Chief Risk Officer",
+  "text": "Which third parties or insiders could expose customer data?",
+  "keywords": "supplier package contractor insider records partner repository cloud storage"
+ }
+]

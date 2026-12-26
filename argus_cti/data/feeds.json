@@ -1,0 +1,32 @@
+[
+ {
+  "source": "Vendor Alpha Research",
+  "indicators": [
+   "login-verify.example",
+   "203.0.113.45",
+   "ec572ce8ee7d3a09561418cdafd1bc08674052710d2505d1df431a840d96f32f",
+   "198.51.100.23",
+   "203.0.113.88",
+   "f8feb5aaebfdb2b32cfeb00332c9aababc6a8de91b1370d1793155bb494132a8",
+   "203.0.113.150"
+  ]
+ },
+ {
+  "source": "SectorShare ISAC",
+  "indicators": [
+   "cdn-sync.example",
+   "198.51.100.23",
+   "203.0.113.88",
+   "c0647fb64056d04d2bda7b11356b4923c25bb011e0bd9a72192258c4fc126632",
+   "203.0.113.150",
+   "203.0.113.12"
+  ]
+ },
+ {
+  "source": "OpenBlog Security",
+  "indicators": [
+   "img-cache.example",
+   "203.0.113.13"
+  ]
+ }
+]
