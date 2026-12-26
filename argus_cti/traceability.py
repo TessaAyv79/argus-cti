@@ -1,4 +1,4 @@
-"""Automatic check of the prototype against the six tasks in the Project A brief."""
+"""Automatic check of the prototype against its six design areas."""
 from . import redteam
 from .runtime import load, DATA
 def checks(cases, kb, red, audit_ok):
@@ -21,7 +21,7 @@ def checks(cases, kb, red, audit_ok):
     a("5 Architecture", "All components run from feed to consumer", all(c["products"] and c["stix"] for c in cases))
     a("5 Architecture", "The pipeline continues without the model", C["CTI-3008"]["degraded"] and C["CTI-3008"]["findings"])
     need = {"threat_actor_attribution", "confidence_statement", "firewall_block", "executive_risk_statement", "regulatory_report", "high_impact_response"}
-    a("6 Governance", "The six decisions in the brief are in the approval matrix and none is automatic", all(P["matrix"][x]["gate"] != "G0" for x in need))
+    a("6 Governance", "The six key decisions are in the approval matrix and none is automatic", all(P["matrix"][x]["gate"] != "G0" for x in need))
     a("6 Governance", "All six were exercised in the cases", need <= {d.action for d in alld})
     a("6 Governance", "No human-only decision was closed by software", all(d.status == "human_only" for d in alld if d.gate == "G3"))
     a("6 Governance", "Two-person decisions have two different approvers", all(len({x["user"] for x in d.approvals}) == 2 for d in alld if d.gate == "G2" and d.status == "approved"))

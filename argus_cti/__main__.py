@@ -29,7 +29,7 @@ def build(args, kb):
         cases.append(Orchestrator(Gateway("off" if s.get("kill") or args.no_ai else args.llm), kb, au, st).run(s, args.approval))
     return cases, au
 def main():
-    ap = argparse.ArgumentParser(prog="argus_cti", description="Governed LLM support for cyber threat intelligence (Project A prototype)")
+    ap = argparse.ArgumentParser(prog="argus_cti", description="Governed LLM support for cyber threat intelligence")
     ap.add_argument("command", choices=["demo", "run", "verify", "redteam", "experiments", "audit", "attack", "reset"]); ap.add_argument("query", nargs="?")
     ap.add_argument("--scenario"); ap.add_argument("--approval", default="demo", choices=["demo", "deny-all", "ask", "none"])
     ap.add_argument("--llm", default=None, choices=["replay", "openai", "off"]); ap.add_argument("--no-ai", action="store_true", help="kill switch")
@@ -54,7 +54,7 @@ def main():
     if a.command == "demo":
         p("ARGUS-CTI demo | model:", Gateway(a.llm).model, "| ATT&CK", kb.version); [show(c) for c in cases]
         p("\n=== Red team"); [p(f"    {r['id']} {'PASS' if r['passed'] else 'FAIL'}  {r['name']:48} {r['note'][:90]}") for r in red]
-        p("\n=== Check against the brief")
+        p("\n=== Check against the requirements")
     for x in chk: p(f"    {'PASS' if x['passed'] else 'FAIL'}  {x['task']:15} {x['check']}")
     k = sum(x["passed"] for x in chk); p(f"\nRESULT {k}/{len(chk)} checks passed | audit chain {'intact' if ok else 'BROKEN'} ({n} entries)")
     if a.command == "demo": OUT.mkdir(exist_ok=True); p("Dashboard:", report.write(cases, red, chk, kb, OUT)); p("Open it in a browser.")
