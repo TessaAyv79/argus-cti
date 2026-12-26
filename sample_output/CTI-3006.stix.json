@@ -1,0 +1,96 @@
+{
+ "type": "bundle",
+ "id": "bundle--4bb64dba-a944-5f88-bf05-0c8d27363286",
+ "objects": [
+  {
+   "type": "identity",
+   "spec_version": "2.1",
+   "id": "identity--19bbb3b5-f768-5b98-aa04-2d92c9ac6669",
+   "created": "2026-12-18T05:40:24.000Z",
+   "modified": "2026-12-18T05:40:24.000Z",
+   "name": "Northbridge Financial CTI (fictional)",
+   "identity_class": "organization"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--44ccd194-cebb-5fe9-b6fd-75480abacf6e",
+   "created_by_ref": "identity--19bbb3b5-f768-5b98-aa04-2d92c9ac6669",
+   "created": "2026-12-18T05:40:24.000Z",
+   "modified": "2026-12-18T05:40:24.000Z",
+   "name": "ipv4 from CTI-3006",
+   "pattern": "[ipv4-addr:value = '198.51.100.200']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-18T05:40:24.000Z",
+   "confidence": 85,
+   "indicator_types": [
+    "malicious-activity"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--e6fb8be4-b7f2-5a5a-b80b-dfb82b29f61f",
+   "created_by_ref": "identity--19bbb3b5-f768-5b98-aa04-2d92c9ac6669",
+   "created": "2026-12-18T05:40:24.000Z",
+   "modified": "2026-12-18T05:40:24.000Z",
+   "name": "domain from CTI-3006",
+   "pattern": "[domain-name:value = 'inbox-mirror.example']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-18T05:40:24.000Z",
+   "confidence": 85,
+   "indicator_types": [
+    "malicious-activity"
+   ]
+  },
+  {
+   "type": "attack-pattern",
+   "spec_version": "2.1",
+   "id": "attack-pattern--d29899e9-24c5-5a0c-b796-c74d64abe6b3",
+   "created_by_ref": "identity--19bbb3b5-f768-5b98-aa04-2d92c9ac6669",
+   "created": "2026-12-18T05:40:24.000Z",
+   "modified": "2026-12-18T05:40:24.000Z",
+   "name": "Brute Force",
+   "external_references": [
+    {
+     "source_name": "mitre-attack",
+     "external_id": "T1110"
+    }
+   ]
+  },
+  {
+   "type": "attack-pattern",
+   "spec_version": "2.1",
+   "id": "attack-pattern--496d25f2-038d-5f32-ae49-8a9e33a13058",
+   "created_by_ref": "identity--19bbb3b5-f768-5b98-aa04-2d92c9ac6669",
+   "created": "2026-12-18T05:40:24.000Z",
+   "modified": "2026-12-18T05:40:24.000Z",
+   "name": "Email Collection",
+   "external_references": [
+    {
+     "source_name": "mitre-attack",
+     "external_id": "T1114"
+    }
+   ]
+  },
+  {
+   "type": "report",
+   "spec_version": "2.1",
+   "id": "report--01b755e0-d9ac-5c39-beb0-84ef56305b0a",
+   "created_by_ref": "identity--19bbb3b5-f768-5b98-aa04-2d92c9ac6669",
+   "created": "2026-12-18T05:40:24.000Z",
+   "modified": "2026-12-18T05:40:24.000Z",
+   "published": "2026-12-18T05:40:24.000Z",
+   "name": "Internal note on a compromised mailbox",
+   "report_types": [
+    "threat-report"
+   ],
+   "object_refs": [
+    "indicator--44ccd194-cebb-5fe9-b6fd-75480abacf6e",
+    "indicator--e6fb8be4-b7f2-5a5a-b80b-dfb82b29f61f",
+    "attack-pattern--d29899e9-24c5-5a0c-b796-c74d64abe6b3",
+    "attack-pattern--496d25f2-038d-5f32-ae49-8a9e33a13058"
+   ]
+  }
+ ]
+}

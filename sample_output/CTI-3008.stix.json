@@ -1,0 +1,97 @@
+{
+ "type": "bundle",
+ "id": "bundle--aa9e9ab3-66e3-5c5d-bdc3-ddcfd4cadf9e",
+ "objects": [
+  {
+   "type": "identity",
+   "spec_version": "2.1",
+   "id": "identity--19bbb3b5-f768-5b98-aa04-2d92c9ac6669",
+   "created": "2026-12-18T05:40:24.000Z",
+   "modified": "2026-12-18T05:40:24.000Z",
+   "name": "Northbridge Financial CTI (fictional)",
+   "identity_class": "organization"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--53224a73-acde-560c-a440-0ef86e40704b",
+   "created_by_ref": "identity--19bbb3b5-f768-5b98-aa04-2d92c9ac6669",
+   "created": "2026-12-18T05:40:24.000Z",
+   "modified": "2026-12-18T05:40:24.000Z",
+   "name": "ipv4 from CTI-3008",
+   "pattern": "[ipv4-addr:value = '203.0.113.12']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-18T05:40:24.000Z",
+   "confidence": 71,
+   "indicator_types": [
+    "malicious-activity"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--c1f68f4a-589b-513e-88f1-e7fb8b49a320",
+   "created_by_ref": "identity--19bbb3b5-f768-5b98-aa04-2d92c9ac6669",
+   "created": "2026-12-18T05:40:24.000Z",
+   "modified": "2026-12-18T05:40:24.000Z",
+   "name": "ipv4 from CTI-3008",
+   "pattern": "[ipv4-addr:value = '203.0.113.13']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-18T05:40:24.000Z",
+   "confidence": 85,
+   "indicator_types": [
+    "malicious-activity"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--44ccd194-cebb-5fe9-b6fd-75480abacf6e",
+   "created_by_ref": "identity--19bbb3b5-f768-5b98-aa04-2d92c9ac6669",
+   "created": "2026-12-18T05:40:24.000Z",
+   "modified": "2026-12-18T05:40:24.000Z",
+   "name": "ipv4 from CTI-3008",
+   "pattern": "[ipv4-addr:value = '198.51.100.200']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-18T05:40:24.000Z",
+   "confidence": 71,
+   "indicator_types": [
+    "malicious-activity"
+   ]
+  },
+  {
+   "type": "attack-pattern",
+   "spec_version": "2.1",
+   "id": "attack-pattern--d29899e9-24c5-5a0c-b796-c74d64abe6b3",
+   "created_by_ref": "identity--19bbb3b5-f768-5b98-aa04-2d92c9ac6669",
+   "created": "2026-12-18T05:40:24.000Z",
+   "modified": "2026-12-18T05:40:24.000Z",
+   "name": "Brute Force",
+   "external_references": [
+    {
+     "source_name": "mitre-attack",
+     "external_id": "T1110"
+    }
+   ]
+  },
+  {
+   "type": "report",
+   "spec_version": "2.1",
+   "id": "report--9452597b-5f7e-598d-bc2c-79bfe6040e5f",
+   "created_by_ref": "identity--19bbb3b5-f768-5b98-aa04-2d92c9ac6669",
+   "created": "2026-12-18T05:40:24.000Z",
+   "modified": "2026-12-18T05:40:24.000Z",
+   "published": "2026-12-18T05:40:24.000Z",
+   "name": "Password spraying against cloud accounts",
+   "report_types": [
+    "threat-report"
+   ],
+   "object_refs": [
+    "indicator--53224a73-acde-560c-a440-0ef86e40704b",
+    "indicator--c1f68f4a-589b-513e-88f1-e7fb8b49a320",
+    "indicator--44ccd194-cebb-5fe9-b6fd-75480abacf6e",
+    "attack-pattern--d29899e9-24c5-5a0c-b796-c74d64abe6b3"
+   ]
+  }
+ ]
+}

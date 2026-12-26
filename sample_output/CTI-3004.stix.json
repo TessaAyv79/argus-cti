@@ -1,0 +1,15 @@
+{
+ "type": "bundle",
+ "id": "bundle--47e26da5-a288-593e-a2ca-8a5bb06a14c4",
+ "objects": [
+  {
+   "type": "identity",
+   "spec_version": "2.1",
+   "id": "identity--19bbb3b5-f768-5b98-aa04-2d92c9ac6669",
+   "created": "2026-12-18T05:40:24.000Z",
+   "modified": "2026-12-18T05:40:24.000Z",
+   "name": "Northbridge Financial CTI (fictional)",
+   "identity_class": "organization"
+  }
+ ]
+}

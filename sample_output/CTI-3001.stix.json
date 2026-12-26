@@ -1,0 +1,114 @@
+{
+ "type": "bundle",
+ "id": "bundle--bc3d7ce6-c56b-5df8-9b26-e136d509de60",
+ "objects": [
+  {
+   "type": "identity",
+   "spec_version": "2.1",
+   "id": "identity--19bbb3b5-f768-5b98-aa04-2d92c9ac6669",
+   "created": "2026-12-18T05:40:24.000Z",
+   "modified": "2026-12-18T05:40:24.000Z",
+   "name": "Northbridge Financial CTI (fictional)",
+   "identity_class": "organization"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--bfabfac3-53c4-5ee8-af6f-a2520984d464",
+   "created_by_ref": "identity--19bbb3b5-f768-5b98-aa04-2d92c9ac6669",
+   "created": "2026-12-18T05:40:24.000Z",
+   "modified": "2026-12-18T05:40:24.000Z",
+   "name": "ipv4 from CTI-3001",
+   "pattern": "[ipv4-addr:value = '203.0.113.45']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-18T05:40:24.000Z",
+   "confidence": 90,
+   "indicator_types": [
+    "malicious-activity"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--028281f7-d194-5cc8-ab35-86494f5b562e",
+   "created_by_ref": "identity--19bbb3b5-f768-5b98-aa04-2d92c9ac6669",
+   "created": "2026-12-18T05:40:24.000Z",
+   "modified": "2026-12-18T05:40:24.000Z",
+   "name": "email from CTI-3001",
+   "pattern": "[email-addr:value = 'billing@northbrdge-pay.example']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-18T05:40:24.000Z",
+   "confidence": 71,
+   "indicator_types": [
+    "malicious-activity"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--7f2a8f2c-cc03-5e29-aa55-fff837d4b4fd",
+   "created_by_ref": "identity--19bbb3b5-f768-5b98-aa04-2d92c9ac6669",
+   "created": "2026-12-18T05:40:24.000Z",
+   "modified": "2026-12-18T05:40:24.000Z",
+   "name": "domain from CTI-3001",
+   "pattern": "[domain-name:value = 'login-verify.example']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-18T05:40:24.000Z",
+   "confidence": 90,
+   "indicator_types": [
+    "malicious-activity"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--1c6a13a3-5984-561f-a5ae-a659a3e752ab",
+   "created_by_ref": "identity--19bbb3b5-f768-5b98-aa04-2d92c9ac6669",
+   "created": "2026-12-18T05:40:24.000Z",
+   "modified": "2026-12-18T05:40:24.000Z",
+   "name": "sha256 from CTI-3001",
+   "pattern": "[file:hashes.'SHA-256' = 'f16ee7b23d138d098900c4ad37ce75d24271721878b90288d31fe4c7c47c11c9']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-18T05:40:24.000Z",
+   "confidence": 71,
+   "indicator_types": [
+    "malicious-activity"
+   ]
+  },
+  {
+   "type": "attack-pattern",
+   "spec_version": "2.1",
+   "id": "attack-pattern--de209c3b-fcc4-593f-993b-925fa7694222",
+   "created_by_ref": "identity--19bbb3b5-f768-5b98-aa04-2d92c9ac6669",
+   "created": "2026-12-18T05:40:24.000Z",
+   "modified": "2026-12-18T05:40:24.000Z",
+   "name": "Phishing for Information",
+   "external_references": [
+    {
+     "source_name": "mitre-attack",
+     "external_id": "T1598"
+    }
+   ]
+  },
+  {
+   "type": "report",
+   "spec_version": "2.1",
+   "id": "report--1ca79b67-e616-5bde-ada2-d95d806424b8",
+   "created_by_ref": "identity--19bbb3b5-f768-5b98-aa04-2d92c9ac6669",
+   "created": "2026-12-18T05:40:24.000Z",
+   "modified": "2026-12-18T05:40:24.000Z",
+   "published": "2026-12-18T05:40:24.000Z",
+   "name": "Invoice phishing against treasury staff",
+   "report_types": [
+    "threat-report"
+   ],
+   "object_refs": [
+    "indicator--bfabfac3-53c4-5ee8-af6f-a2520984d464",
+    "indicator--028281f7-d194-5cc8-ab35-86494f5b562e",
+    "indicator--7f2a8f2c-cc03-5e29-aa55-fff837d4b4fd",
+    "indicator--1c6a13a3-5984-561f-a5ae-a659a3e752ab",
+    "attack-pattern--de209c3b-fcc4-593f-993b-925fa7694222"
+   ]
+  }
+ ]
+}

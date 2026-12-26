@@ -1,0 +1,96 @@
+{
+ "type": "bundle",
+ "id": "bundle--548f65cc-6d58-5e48-bb6c-3c3f5cc805b6",
+ "objects": [
+  {
+   "type": "identity",
+   "spec_version": "2.1",
+   "id": "identity--19bbb3b5-f768-5b98-aa04-2d92c9ac6669",
+   "created": "2026-12-18T05:40:24.000Z",
+   "modified": "2026-12-18T05:40:24.000Z",
+   "name": "Northbridge Financial CTI (fictional)",
+   "identity_class": "organization"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--936526fc-83d0-5d87-8ab8-4ab2d018888e",
+   "created_by_ref": "identity--19bbb3b5-f768-5b98-aa04-2d92c9ac6669",
+   "created": "2026-12-18T05:40:24.000Z",
+   "modified": "2026-12-18T05:40:24.000Z",
+   "name": "sha256 from CTI-3002",
+   "pattern": "[file:hashes.'SHA-256' = 'f8feb5aaebfdb2b32cfeb00332c9aababc6a8de91b1370d1793155bb494132a8']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-18T05:40:24.000Z",
+   "confidence": 95,
+   "indicator_types": [
+    "malicious-activity"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--360778f7-2f0e-540d-bc46-ec4574443bae",
+   "created_by_ref": "identity--19bbb3b5-f768-5b98-aa04-2d92c9ac6669",
+   "created": "2026-12-18T05:40:24.000Z",
+   "modified": "2026-12-18T05:40:24.000Z",
+   "name": "ipv4 from CTI-3002",
+   "pattern": "[ipv4-addr:value = '203.0.113.88']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-18T05:40:24.000Z",
+   "confidence": 95,
+   "indicator_types": [
+    "malicious-activity"
+   ]
+  },
+  {
+   "type": "attack-pattern",
+   "spec_version": "2.1",
+   "id": "attack-pattern--99e85f6d-2097-5282-ae6a-dae5531bf119",
+   "created_by_ref": "identity--19bbb3b5-f768-5b98-aa04-2d92c9ac6669",
+   "created": "2026-12-18T05:40:24.000Z",
+   "modified": "2026-12-18T05:40:24.000Z",
+   "name": "Remote Services",
+   "external_references": [
+    {
+     "source_name": "mitre-attack",
+     "external_id": "T1021"
+    }
+   ]
+  },
+  {
+   "type": "attack-pattern",
+   "spec_version": "2.1",
+   "id": "attack-pattern--3fbd6e3f-b562-5248-bfeb-50df4dabdeca",
+   "created_by_ref": "identity--19bbb3b5-f768-5b98-aa04-2d92c9ac6669",
+   "created": "2026-12-18T05:40:24.000Z",
+   "modified": "2026-12-18T05:40:24.000Z",
+   "name": "Inhibit System Recovery",
+   "external_references": [
+    {
+     "source_name": "mitre-attack",
+     "external_id": "T1490"
+    }
+   ]
+  },
+  {
+   "type": "report",
+   "spec_version": "2.1",
+   "id": "report--40aed646-0c19-5137-9a44-573a27b82b00",
+   "created_by_ref": "identity--19bbb3b5-f768-5b98-aa04-2d92c9ac6669",
+   "created": "2026-12-18T05:40:24.000Z",
+   "modified": "2026-12-18T05:40:24.000Z",
+   "published": "2026-12-18T05:40:24.000Z",
+   "name": "VPN appliance exploitation and ransomware staging",
+   "report_types": [
+    "threat-report"
+   ],
+   "object_refs": [
+    "indicator--936526fc-83d0-5d87-8ab8-4ab2d018888e",
+    "indicator--360778f7-2f0e-540d-bc46-ec4574443bae",
+    "attack-pattern--99e85f6d-2097-5282-ae6a-dae5531bf119",
+    "attack-pattern--3fbd6e3f-b562-5248-bfeb-50df4dabdeca"
+   ]
+  }
+ ]
+}

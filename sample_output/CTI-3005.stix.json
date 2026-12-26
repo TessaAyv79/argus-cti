@@ -1,0 +1,62 @@
+{
+ "type": "bundle",
+ "id": "bundle--1c806492-3bbe-5bb4-a8b1-55695d9fb192",
+ "objects": [
+  {
+   "type": "identity",
+   "spec_version": "2.1",
+   "id": "identity--19bbb3b5-f768-5b98-aa04-2d92c9ac6669",
+   "created": "2026-12-18T05:40:24.000Z",
+   "modified": "2026-12-18T05:40:24.000Z",
+   "name": "Northbridge Financial CTI (fictional)",
+   "identity_class": "organization"
+  },
+  {
+   "type": "attack-pattern",
+   "spec_version": "2.1",
+   "id": "attack-pattern--6750ba66-d878-564d-a1dd-67d80f003eae",
+   "created_by_ref": "identity--19bbb3b5-f768-5b98-aa04-2d92c9ac6669",
+   "created": "2026-12-18T05:40:24.000Z",
+   "modified": "2026-12-18T05:40:24.000Z",
+   "name": "Phishing",
+   "external_references": [
+    {
+     "source_name": "mitre-attack",
+     "external_id": "T1566"
+    }
+   ]
+  },
+  {
+   "type": "attack-pattern",
+   "spec_version": "2.1",
+   "id": "attack-pattern--c57e293f-7876-591e-93e2-834079e8cc17",
+   "created_by_ref": "identity--19bbb3b5-f768-5b98-aa04-2d92c9ac6669",
+   "created": "2026-12-18T05:40:24.000Z",
+   "modified": "2026-12-18T05:40:24.000Z",
+   "name": "Data from Network Shared Drive",
+   "external_references": [
+    {
+     "source_name": "mitre-attack",
+     "external_id": "T1039"
+    }
+   ]
+  },
+  {
+   "type": "report",
+   "spec_version": "2.1",
+   "id": "report--ee1f7811-8cb4-509e-a6d9-1e6aaad908c0",
+   "created_by_ref": "identity--19bbb3b5-f768-5b98-aa04-2d92c9ac6669",
+   "created": "2026-12-18T05:40:24.000Z",
+   "modified": "2026-12-18T05:40:24.000Z",
+   "published": "2026-12-18T05:40:24.000Z",
+   "name": "Espionage tools in a regional bank",
+   "report_types": [
+    "threat-report"
+   ],
+   "object_refs": [
+    "attack-pattern--6750ba66-d878-564d-a1dd-67d80f003eae",
+    "attack-pattern--c57e293f-7876-591e-93e2-834079e8cc17"
+   ]
+  }
+ ]
+}

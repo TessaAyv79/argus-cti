@@ -1,0 +1,80 @@
+{
+ "type": "bundle",
+ "id": "bundle--1f2b92ef-0c5c-50b7-a93b-e52ab3034c02",
+ "objects": [
+  {
+   "type": "identity",
+   "spec_version": "2.1",
+   "id": "identity--19bbb3b5-f768-5b98-aa04-2d92c9ac6669",
+   "created": "2026-12-18T05:40:24.000Z",
+   "modified": "2026-12-18T05:40:24.000Z",
+   "name": "Northbridge Financial CTI (fictional)",
+   "identity_class": "organization"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--ba0d2423-b469-54a4-ae84-903513e7708a",
+   "created_by_ref": "identity--19bbb3b5-f768-5b98-aa04-2d92c9ac6669",
+   "created": "2026-12-18T05:40:24.000Z",
+   "modified": "2026-12-18T05:40:24.000Z",
+   "name": "ipv4 from CTI-3003",
+   "pattern": "[ipv4-addr:value = '203.0.113.150']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-18T05:40:24.000Z",
+   "confidence": 93,
+   "indicator_types": [
+    "malicious-activity"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--f0cd6cdb-4cb3-5c8a-8ba8-67e58b4137cc",
+   "created_by_ref": "identity--19bbb3b5-f768-5b98-aa04-2d92c9ac6669",
+   "created": "2026-12-18T05:40:24.000Z",
+   "modified": "2026-12-18T05:40:24.000Z",
+   "name": "sha256 from CTI-3003",
+   "pattern": "[file:hashes.'SHA-256' = 'c0647fb64056d04d2bda7b11356b4923c25bb011e0bd9a72192258c4fc126632']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-18T05:40:24.000Z",
+   "confidence": 81,
+   "indicator_types": [
+    "malicious-activity"
+   ]
+  },
+  {
+   "type": "attack-pattern",
+   "spec_version": "2.1",
+   "id": "attack-pattern--3e8abb64-a0e9-5666-b33d-3e461c28b242",
+   "created_by_ref": "identity--19bbb3b5-f768-5b98-aa04-2d92c9ac6669",
+   "created": "2026-12-18T05:40:24.000Z",
+   "modified": "2026-12-18T05:40:24.000Z",
+   "name": "Scheduled Task/Job",
+   "external_references": [
+    {
+     "source_name": "mitre-attack",
+     "external_id": "T1053"
+    }
+   ]
+  },
+  {
+   "type": "report",
+   "spec_version": "2.1",
+   "id": "report--5e40ab8d-20b4-5b2e-870b-6bfc1d646c42",
+   "created_by_ref": "identity--19bbb3b5-f768-5b98-aa04-2d92c9ac6669",
+   "created": "2026-12-18T05:40:24.000Z",
+   "modified": "2026-12-18T05:40:24.000Z",
+   "published": "2026-12-18T05:40:24.000Z",
+   "name": "Web shell on a document portal",
+   "report_types": [
+    "threat-report"
+   ],
+   "object_refs": [
+    "indicator--ba0d2423-b469-54a4-ae84-903513e7708a",
+    "indicator--f0cd6cdb-4cb3-5c8a-8ba8-67e58b4137cc",
+    "attack-pattern--3e8abb64-a0e9-5666-b33d-3e461c28b242"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,98 @@
+{
+ "type": "bundle",
+ "id": "bundle--a68a44d1-b91a-52ce-a645-17afda62d67f",
+ "objects": [
+  {
+   "type": "identity",
+   "spec_version": "2.1",
+   "id": "identity--19bbb3b5-f768-5b98-aa04-2d92c9ac6669",
+   "created": "2026-12-18T05:40:24.000Z",
+   "modified": "2026-12-18T05:40:24.000Z",
+   "name": "Northbridge Financial CTI (fictional)",
+   "identity_class": "organization"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--49bedd14-f517-502c-8549-c4a5b899b1f9",
+   "created_by_ref": "identity--19bbb3b5-f768-5b98-aa04-2d92c9ac6669",
+   "created": "2026-12-18T05:40:24.000Z",
+   "modified": "2026-12-18T05:40:24.000Z",
+   "name": "domain from CTI-3007",
+   "pattern": "[domain-name:value = 'cdn-sync.example']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-18T05:40:24.000Z",
+   "confidence": 90,
+   "indicator_types": [
+    "malicious-activity"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--9a85fc12-4139-5ff2-8c91-9e934a3246a7",
+   "created_by_ref": "identity--19bbb3b5-f768-5b98-aa04-2d92c9ac6669",
+   "created": "2026-12-18T05:40:24.000Z",
+   "modified": "2026-12-18T05:40:24.000Z",
+   "name": "ipv4 from CTI-3007",
+   "pattern": "[ipv4-addr:value = '198.51.100.23']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-18T05:40:24.000Z",
+   "confidence": 90,
+   "indicator_types": [
+    "malicious-activity"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--42284f18-e27e-56cc-ba28-6b6c85a74a51",
+   "created_by_ref": "identity--19bbb3b5-f768-5b98-aa04-2d92c9ac6669",
+   "created": "2026-12-18T05:40:24.000Z",
+   "modified": "2026-12-18T05:40:24.000Z",
+   "name": "sha256 from CTI-3007",
+   "pattern": "[file:hashes.'SHA-256' = 'ec572ce8ee7d3a09561418cdafd1bc08674052710d2505d1df431a840d96f32f']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-18T05:40:24.000Z",
+   "confidence": 71,
+   "indicator_types": [
+    "malicious-activity"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--7e913428-f5a1-58c4-95fc-2bce523c9cd5",
+   "created_by_ref": "identity--19bbb3b5-f768-5b98-aa04-2d92c9ac6669",
+   "created": "2026-12-18T05:40:24.000Z",
+   "modified": "2026-12-18T05:40:24.000Z",
+   "name": "sha256 from CTI-3007",
+   "pattern": "[file:hashes.'SHA-256' = '607336507b969d6d8c422160f343b76aff43cfc68a2f88ecb34b0577e2e4be52']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-18T05:40:24.000Z",
+   "confidence": 71,
+   "indicator_types": [
+    "malicious-activity"
+   ]
+  },
+  {
+   "type": "report",
+   "spec_version": "2.1",
+   "id": "report--76112f12-77be-50e7-a122-749865d8ce5e",
+   "created_by_ref": "identity--19bbb3b5-f768-5b98-aa04-2d92c9ac6669",
+   "created": "2026-12-18T05:40:24.000Z",
+   "modified": "2026-12-18T05:40:24.000Z",
+   "published": "2026-12-18T05:40:24.000Z",
+   "name": "Loader delivered through a fake browser update",
+   "report_types": [
+    "threat-report"
+   ],
+   "object_refs": [
+    "indicator--49bedd14-f517-502c-8549-c4a5b899b1f9",
+    "indicator--9a85fc12-4139-5ff2-8c91-9e934a3246a7",
+    "indicator--42284f18-e27e-56cc-ba28-6b6c85a74a51",
+    "indicator--7e913428-f5a1-58c4-95fc-2bce523c9cd5"
+   ]
+  }
+ ]
+}
