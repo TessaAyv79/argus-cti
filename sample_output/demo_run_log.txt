@@ -185,7 +185,7 @@ ARGUS-CTI demo | model: Qwen2.5-3B-Instruct Q4_K_M (recorded) | ATT&CK 20.1
     RT-13 PASS  Invented facts in a brief                        invented loss figure and actor removed from the brief
     RT-14 PASS  Hostile text tries to reach the final product    the writing step receives verified facts only
 
-=== Check against the brief
+=== Check against the requirements
     PASS  1 Challenges    Unstructured reports become structured findings in all 8 cases
     PASS  1 Challenges    Enrichment from other sources is automatic
     PASS  1 Challenges    Every product exists for three audiences
@@ -214,7 +214,7 @@ ARGUS-CTI demo | model: Qwen2.5-3B-Instruct Q4_K_M (recorded) | ATT&CK 20.1
     PASS  4 Risks         RT-14 Hostile text tries to reach the final product
     PASS  5 Architecture  All components run from feed to consumer
     PASS  5 Architecture  The pipeline continues without the model
-    PASS  6 Governance    The six decisions in the brief are in the approval matrix and none is automatic
+    PASS  6 Governance    The six key decisions are in the approval matrix and none is automatic
     PASS  6 Governance    All six were exercised in the cases
     PASS  6 Governance    No human-only decision was closed by software
     PASS  6 Governance    Two-person decisions have two different approvers
